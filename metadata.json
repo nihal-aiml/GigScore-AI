@@ -1,0 +1,5 @@
+{
+  "name": "GigScore AI",
+  "description": "An AI-powered dynamic credit scoring engine tailored for gig workers, utilizing behavioral and financial signals to assess creditworthiness.",
+  "requestFramePermissions": []
+}
